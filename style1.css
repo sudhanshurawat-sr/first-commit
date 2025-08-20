@@ -1,0 +1,93 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    text-transform: capitalize;
+    font-family: sans-serif;
+    background-color: rgb(242, 233, 217);
+    /* background-color: rgb(11, 11, 11); */
+     /* background-image: linear-gradient(  130deg in lch, black 25%, rgb(0, 183, 255), rgb(0, 106, 227) ); */
+     background-image: linear-gradient(to right in lch, white 0% 1%, pink 1% 7%, white 7% 8%, pink 8% 14%, white 14% 15%, pink 15% 21%, white 21% 22%, pink 22% 28%, white 28% 29%, pink 29% 35%, white 35% 36%, pink 36% 42%, white 42% 43%, pink 43% 49%, white 49% 50%, pink 50% 56%, white 56% 57%, pink 57% 63%, white 63% 64%, pink 64% 70%, white 70% 71%, pink 71% 77%, white 77% 78%, pink 78% 84%, white 84% 85%, pink 85% 91%, white 91% 92%, pink 92% 98%, white 98% 99%, pink 99% 100%);
+
+
+}
+
+a {
+    text-decoration: none;
+    
+}
+
+.navigation {
+   
+    display: flex;
+    justify-content: space-between;
+    align-items: start;
+    padding: 15px;
+    min-height: 12vh;
+    
+   
+    
+}
+.nav-left a{
+    color: black;
+    font-weight: 800;
+    font-size: larger;
+}
+.nav-middle a {
+
+    padding: 5px;
+    color: black;
+}
+.nav-middle{
+    margin-left: 185px;
+}
+.nav-right a {
+    color: rgb(80, 79, 79);
+    font-size: larger;
+}
+.hero-section{
+    display: flex;
+    margin-left: 5px;
+    margin-right: 5px;
+}
+.left-box{
+   border: transparent;
+    width: 55vw;
+    height: 97vh;
+    /* margin-left: ; */
+
+
+}
+.right-box{
+    border: transparent;
+    width: 53.2vw;
+    height: 97vh;
+    margin-right: 27px;
+
+
+}
+.material{
+    display: flex;
+    margin: 15px;
+    
+    
+}
+.size{
+    display: flex;
+    margin: 15px;
+}
+.weight{
+    display: flex;
+    margin: 20px;
+    
+}
+.finish{
+    display: flex;
+    margin: 15px;
+}
+.hook{
+    display: flex;
+}
